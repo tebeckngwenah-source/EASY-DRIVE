@@ -1,0 +1,214 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Easy_Drive - Your Trusted #1 Solution for Document Services. Driver's License, Vehicle Registration, Residence Permits and more across Europe, UK and USA.">
+    <meta name="keywords" content="driver's license, document services, vehicle registration, residence permit, Easy Drive">
+    <title>{% block title %}Easy_Drive — Your Trusted Digital Document Solution{% endblock %}</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="me-3">
+                        <i class="fab fa-whatsapp me-1"></i>
+                        <a href="https://wa.me/16148964289" target="_blank">+1 (614) 896-4289</a>
+                    </span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span class="badge-top">
+                        <i class="fas fa-shield-alt me-1"></i> Trusted • Fast • Secure • Professional
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'home' %}">
+                <img src="{% static 'core/images/logo.png' %}" alt="Easy Drive Logo" height="55">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}" 
+                           href="{% url 'home' %}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}" 
+                           href="{% url 'about' %}">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.resolver_match.url_name == 'services' %}active{% endif %}" 
+                           href="{% url 'services' %}">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.resolver_match.url_name == 'how_it_works' %}active{% endif %}" 
+                           href="{% url 'how_it_works' %}">How It Works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.resolver_match.url_name == 'faq' %}active{% endif %}" 
+                           href="{% url 'faq' %}">FAQ</a>
+                    </li>
+
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-whatsapp" href="{% url 'contact' %}">
+                            <i class="fas fa-envelope me-1"></i> Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MESSAGES -->
+    {% if messages %}
+    <div class="container mt-3">
+        {% for message in messages %}
+        <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+            {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <!-- MAIN CONTENT -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/16148964289" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img src="{% static 'core/images/logo.png' %}" alt="Easy Drive" height="60" class="mb-3">
+                    <p class="footer-desc">
+                        Easy_Drive is your trusted digital document assistance platform. 
+                        We help individuals, families, workers, and students across Europe, 
+                        UK, and America access important documents conveniently from home.
+                    </p>
+                    <div class="social-links mt-3">
+                        <a href="https://wa.me/16148964289" target="_blank" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="{% url 'home' %}"><i class="fas fa-chevron-right me-1"></i>Home</a></li>
+                        <li><a href="{% url 'about' %}"><i class="fas fa-chevron-right me-1"></i>About Us</a></li>
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Services</a></li>
+                        <li><a href="{% url 'how_it_works' %}"><i class="fas fa-chevron-right me-1"></i>How It Works</a></li>
+                        <li><a href="{% url 'faq' %}"><i class="fas fa-chevron-right me-1"></i>FAQ</a></li>
+                        <li><a href="{% url 'contact' %}"><i class="fas fa-chevron-right me-1"></i>Contact</a></li>
+                        <li><a href="{% url 'privacy_policy' %}"><i class="fas fa-chevron-right me-1"></i>Privacy Policy</a></li>
+                        <li><a href="{% url 'terms' %}"><i class="fas fa-chevron-right me-1"></i>Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Our Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Driver's License Support</a></li>
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Vehicle Registration</a></li>
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Residence Permit</a></li>
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Passport Renewal</a></li>
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Document Translation</a></li>
+                        <li><a href="{% url 'services' %}"><i class="fas fa-chevron-right me-1"></i>Work Permit</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <a href="https://wa.me/16148964289" target="_blank">+1 (614) 896-4289</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@easydrive.com">info@easydrive.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-globe"></i>
+                            Europe • UK • USA
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            Mon - Sat: 9:00 AM - 6:00 PM
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/16148964289" target="_blank" class="btn btn-whatsapp mt-3 w-100">
+                        <i class="fab fa-whatsapp me-2"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="footer-copy">
+                        &copy; {% now "Y" %} Easy_Drive. All Rights Reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="{% url 'privacy_policy' %}">Privacy Policy</a>
+                    <span class="mx-2">|</span>
+                    <a href="{% url 'terms' %}">Terms & Conditions</a>
+                    <span class="mx-2">|</span>
+                    <a href="{% url 'faq' %}">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="{% static 'core/js/main.js' %}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

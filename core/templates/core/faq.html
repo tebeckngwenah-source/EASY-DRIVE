@@ -1,0 +1,198 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}FAQ — Easy_Drive Document Services{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container text-center">
+        <h1 data-aos="fade-up">Frequently Asked Questions</h1>
+        <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-delay="100">
+            <ol class="breadcrumb justify-content-center mt-3">
+                <li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+                <li class="breadcrumb-item active">FAQ</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<section class="bg-white">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <span class="section-badge">Got Questions?</span>
+                    <h2 class="section-title">We Have <span>Answers</span></h2>
+                    <div class="section-divider center"></div>
+                    <p class="section-subtitle mx-auto">
+                        Find answers to the most common questions about Easy_Drive and our services.
+                    </p>
+                </div>
+
+                <div class="accordion" id="faqAccordion" data-aos="fade-up">
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                Can I start my document process online?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! Easy_Drive is designed to help users begin their document process remotely from home. Simply contact us via WhatsApp, email, or our website contact form, and our professional team will guide you through every step of the process without you needing to visit any office or stand in any queue.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                Do I need to travel or visit any office?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                In many cases, much of the preparation and support can be handled remotely depending on the service and country regulations. Our goal is to minimize the need for physical visits. While some official procedures may require in-person attendance at government institutions, Easy_Drive ensures you are fully prepared and guided before any necessary visit.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                Is my personal information secure with Easy_Drive?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Absolutely. Easy_Drive prioritizes professionalism and confidentiality. We follow strict professional standards when handling client documentation and communication. Your personal information is never shared with third parties without your explicit consent. We ensure safe communication, professional handling of all information, and transparent service procedures at all times.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                How fast is the document processing service?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Processing times depend on the type of document and local administrative procedures in your country. However, our team works efficiently to assist you as quickly as possible. We prioritize speed and professionalism in every case. Once you contact us, we begin working on your case immediately and keep you updated throughout the entire process.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                Can Easy_Drive help international clients?
+                            </button>
+                        </h2>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! Easy_Drive proudly supports clients across Europe, the United Kingdom, and America. Our team has experience with administrative procedures in multiple countries including Spain, Germany, France, Italy, Netherlands, Belgium, Portugal, Sweden, Norway, Poland, Switzerland, the UK, and the United States. No matter where you are located, we are here to help.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                What types of documents can Easy_Drive help with?
+                            </button>
+                        </h2>
+                        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Easy_Drive provides support for a wide range of documents including: Driver's licenses, vehicle registrations, residence permits, passports, national IDs, work permits, student documentation, tax identification numbers, employment verification, document translations, notarizations, visa documentation, and much more. Contact us to inquire about your specific document needs.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                How do I contact Easy_Drive?
+                            </button>
+                        </h2>
+                        <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                You can contact Easy_Drive through multiple channels: WhatsApp at <strong>+1 (614) 896-4289</strong> for instant messaging, via email at <strong>info@easydrive.com</strong>, or by filling out the contact form on our website. WhatsApp is our fastest response channel and we recommend it for urgent inquiries. We are available Monday to Saturday, 9:00 AM to 6:00 PM.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                Is Easy_Drive affordable?
+                            </button>
+                        </h2>
+                        <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. Easy_Drive aims to provide cost-effective services without compromising quality. We believe everyone deserves access to professional document assistance at fair and transparent prices. Contact us today to discuss your specific service needs and get a quote tailored to your requirements.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                Can Easy_Drive help students with documentation?
+                            </button>
+                        </h2>
+                        <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Absolutely! International students often struggle with administrative procedures in foreign countries. Easy_Drive specializes in helping students with residence registration guidance, student permit support, school documentation assistance, translation support, and administrative appointment guidance. We make the student experience much smoother and less stressful.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                                <i class="fas fa-question-circle me-2 text-primary"></i>
+                                What makes Easy_Drive different from other services?
+                            </button>
+                        </h2>
+                        <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Easy_Drive stands out for its combination of speed, professionalism, security, affordability, and international reach. Unlike generic services, we specialize specifically in document assistance and have deep knowledge of administrative procedures across multiple countries. Our team provides personalized attention to each client, ensuring you receive the guidance and support you actually need — no confusion, no unnecessary complications.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- STILL HAVE QUESTIONS -->
+        <div class="text-center mt-5" data-aos="fade-up">
+            <div class="still-question-box">
+                <i class="fas fa-headset"></i>
+                <h4>Still Have Questions?</h4>
+                <p>Our support team is ready to answer any question you may have. Contact us now!</p>
+                <div class="d-flex justify-content-center flex-wrap gap-3 mt-3">
+                    <a href="https://wa.me/16148964289" target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp me-2"></i> Chat on WhatsApp
+                    </a>
+                    <a href="{% url 'contact' %}" class="btn-primary-custom">
+                        <i class="fas fa-envelope me-2"></i> Send a Message
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,433 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Easy_Drive — Your Trusted #1 Digital Document Solution{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="container position-relative">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    Trusted #1 Document Solution
+                </div>
+                <h1 class="hero-title">
+                    Your Trusted <span>Digital Document</span> Solution
+                </h1>
+                <p class="hero-description">
+                    Easy_Drive helps individuals, families, workers, and students across 
+                    Europe, the UK, and America access important document services from 
+                    the comfort of their homes. Fast, secure, and professional.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="https://wa.me/16148964289" target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp me-2"></i> WhatsApp Us Now
+                    </a>
+                    <a href="{% url 'services' %}" class="btn-outline-custom">
+                        <i class="fas fa-file-alt me-2"></i> Our Services
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number"><span class="counter" data-target="5000">0</span>+</span>
+                        <span class="hero-stat-label">Clients Served</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number"><span class="counter" data-target="15">0</span>+</span>
+                        <span class="hero-stat-label">Countries</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number"><span class="counter" data-target="98">0</span>%</span>
+                        <span class="hero-stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="hero-image-wrapper">
+                    <img src="{% static 'core/images/banner.png' %}" alt="Easy Drive Document Services">
+                    <div class="hero-badge-float left">
+                        <i class="fas fa-shield-check"></i>
+                        <div>
+                            <div style="font-size:0.75rem; color:#666">Service</div>
+                            <div>100% Secure</div>
+                        </div>
+                    </div>
+                    <div class="hero-badge-float right">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <div style="font-size:0.75rem; color:#666">Support</div>
+                            <div>Fast & Reliable</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BANNER SECTION -->
+<section class="banner-section" data-aos="fade-up">
+    <div class="container">
+        <div class="banner-image-wrapper">
+            <img src="{% static 'core/images/banner.png' %}" alt="Easy Drive - Trusted Document Services">
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="bg-white">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">Why Choose Easy_Drive?</span>
+            <h2 class="section-title">What Makes Us <span>Different</span></h2>
+            <div class="section-divider center"></div>
+            <p class="section-subtitle mx-auto">
+                We understand that time is valuable. Our experienced support team guides 
+                clients through every step professionally and efficiently.
+            </p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h4>Fast & Reliable Service</h4>
+                    <p>We prioritize speed, professionalism, and customer satisfaction. Our experts work efficiently to reduce delays and provide smooth processing support.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-house"></i>
+                    </div>
+                    <h4>100% Online Convenience</h4>
+                    <p>No need to waste hours in queues or travel long distances. Easy_Drive allows you to begin your document process directly from your home.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4>Professional Assistance</h4>
+                    <p>Our experienced support agents provide clear guidance and assistance for different document-related procedures with expertise and care.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Privacy & Security</h4>
+                    <p>Your information and documentation are treated with confidentiality and handled with the highest professional standards at all times.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h4>Affordable Solutions</h4>
+                    <p>We aim to provide cost-effective services without compromising quality. Everyone deserves access to professional document assistance.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h4>International Support</h4>
+                    <p>Easy_Drive assists clients across Europe, the United Kingdom, and America with multiple document support services for every need.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES OVERVIEW -->
+<section class="bg-light-blue">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">What We Offer</span>
+            <h2 class="section-title">Our Core <span>Services</span></h2>
+            <div class="section-divider center"></div>
+            <p class="section-subtitle mx-auto">
+                Easy_Drive provides support for a wide range of document-related services 
+                across Europe, the UK, and the United States.
+            </p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-card">
+                    <div class="service-card-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h5>Driver's License Support</h5>
+                    <p>We assist clients with driver's license applications, renewals, and international driving permit guidance across multiple countries.</p>
+                    <a href="{% url 'services' %}" class="btn-primary-custom mt-3" style="font-size:0.85rem; padding:10px 20px;">
+                        Learn More <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-card">
+                    <div class="service-card-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h5>Vehicle Registration Support</h5>
+                    <p>Get assistance with vehicle registration, ownership transfer guidance, and all vehicle documentation requirements easily.</p>
+                    <a href="{% url 'services' %}" class="btn-primary-custom mt-3" style="font-size:0.85rem; padding:10px 20px;">
+                        Learn More <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-card">
+                    <div class="service-card-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h5>Residence Permit Assistance</h5>
+                    <p>We help individuals and families navigate residence permit applications, address registrations, and municipal documentation.</p>
+                    <a href="{% url 'services' %}" class="btn-primary-custom mt-3" style="font-size:0.85rem; padding:10px 20px;">
+                        Learn More <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-card">
+                    <div class="service-card-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h5>Passport & Travel Documents</h5>
+                    <p>Passport renewal preparation support, national ID guidance, and visa documentation assistance for international travelers.</p>
+                    <a href="{% url 'services' %}" class="btn-primary-custom mt-3" style="font-size:0.85rem; padding:10px 20px;">
+                        Learn More <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-card">
+                    <div class="service-card-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h5>Document Translation</h5>
+                    <p>Professional multilingual translation assistance for international document use, certificates, and administrative records.</p>
+                    <a href="{% url 'services' %}" class="btn-primary-custom mt-3" style="font-size:0.85rem; padding:10px 20px;">
+                        Learn More <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-card">
+                    <div class="service-card-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h5>Work Permit Assistance</h5>
+                    <p>Employment documentation, work permit guidance, and administrative support for workers moving between countries.</p>
+                    <a href="{% url 'services' %}" class="btn-primary-custom mt-3" style="font-size:0.85rem; padding:10px 20px;">
+                        Learn More <i class="fas fa-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5" data-aos="fade-up">
+            <a href="{% url 'services' %}" class="btn-primary-custom">
+                <i class="fas fa-th-list me-2"></i> View All Services
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- REGIONS WE SERVE -->
+<section class="bg-white">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">Global Reach</span>
+            <h2 class="section-title">Regions We <span>Serve</span></h2>
+            <div class="section-divider center"></div>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h4>🇪🇺 Europe</h4>
+                    <p>Spain, Germany, France, Italy, Netherlands, Belgium, Portugal, Sweden, Norway, Poland, Switzerland and more.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h4>🇬🇧 United Kingdom</h4>
+                    <p>UK driving license support, provisional license guidance, vehicle registration, national insurance documentation and more.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-card text-center">
+                    <div class="feature-icon">
+                        <i class="fas fa-star-spangled-banner"></i>
+                    </div>
+                    <h4>🇺🇸 United States & America</h4>
+                    <p>Driver's license assistance, state ID guidance, vehicle title & registration support, DMV appointment assistance and more.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="steps-section">
+    <div class="container position-relative">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge" style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.2);">Simple Process</span>
+            <h2 class="section-title" style="color:#fff;">How Easy_Drive <span style="color:var(--secondary)">Works</span></h2>
+            <div class="section-divider center"></div>
+            <p class="section-subtitle mx-auto" style="color:rgba(255,255,255,0.7);">
+                Our process is designed to be simple, fast, and user-friendly.
+            </p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h5>Contact Us</h5>
+                    <p>Reach out via WhatsApp, email, or our website.</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="150">
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h5>Tell Us Your Need</h5>
+                    <p>Describe the document or service you require.</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h5>Submit Info</h5>
+                    <p>Our team explains all necessary requirements.</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="250">
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h5>We Assist</h5>
+                    <p>Experts assist you throughout the process professionally.</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <h5>Get Updates</h5>
+                    <p>Stay informed during every stage of the process.</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-6" data-aos="fade-up" data-aos-delay="350">
+                <div class="step-card">
+                    <div class="step-number">6</div>
+                    <h5>Enjoy Result</h5>
+                    <p>Complete your process from the comfort of your home.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5" data-aos="fade-up">
+            <a href="{% url 'how_it_works' %}" class="btn-outline-custom">
+                Learn More About Our Process <i class="fas fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-light-blue">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">Client Reviews</span>
+            <h2 class="section-title">What Our <span>Clients Say</span></h2>
+            <div class="section-divider center"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Easy_Drive helped me get my driver's license renewal sorted in Germany without any hassle. The team was incredibly professional and responsive. I couldn't believe how smooth the process was!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div>
+                            <p class="author-name">Maria K.</p>
+                            <p class="author-country">🇩🇪 Germany</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As an international student in Spain, I was lost with the residence permit process. Easy_Drive guided me through every step. Their support was outstanding and very affordable!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JA</div>
+                        <div>
+                            <p class="author-name">James A.</p>
+                            <p class="author-country">🇪🇸 Spain</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I needed help with my US driver's license and Easy_Drive made the whole DMV process easy to understand. Fast, clear communication and excellent results. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SR</div>
+                        <div>
+                            <p class="author-name">Sarah R.</p>
+                            <p class="author-country">🇺🇸 United States</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section py-5">
+    <div class="container text-center position-relative" data-aos="zoom-in">
+        <h2 style="color:#fff; font-weight:800; font-size:clamp(1.8rem,4vw,2.8rem); margin-bottom:15px;">
+            Ready to Get Your Documents Processed?
+        </h2>
+        <p style="color:rgba(255,255,255,0.85); font-size:1.05rem; margin-bottom:35px; max-width:600px; margin-left:auto; margin-right:auto;">
+            Contact Easy_Drive today and let our professional team simplify your document 
+            process from the comfort of your home.
+        </p>
+        <div class="d-flex justify-content-center flex-wrap gap-3">
+            <a href="https://wa.me/16148964289" target="_blank" class="btn-whatsapp" style="font-size:1.05rem; padding:14px 30px;">
+                <i class="fab fa-whatsapp me-2"></i> WhatsApp: +1 (614) 896-4289
+            </a>
+            <a href="{% url 'contact' %}" class="btn-outline-custom">
+                <i class="fas fa-envelope me-2"></i> Send a Message
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

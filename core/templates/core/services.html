@@ -1,0 +1,374 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Our Services — Easy_Drive Document Solutions{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+    <div class="container text-center">
+        <h1 data-aos="fade-up">Our Services</h1>
+        <p style="color:rgba(255,255,255,0.75); max-width:600px; margin:15px auto 0; font-size:1rem;" data-aos="fade-up" data-aos-delay="100">
+            Comprehensive document assistance services across Europe, UK, and America
+        </p>
+        <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-delay="150">
+            <ol class="breadcrumb justify-content-center mt-3">
+                <li class="breadcrumb-item"><a href="{% url 'home' %}">Home</a></li>
+                <li class="breadcrumb-item active">Services</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<!-- CORE SERVICES -->
+<section class="bg-white">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">What We Offer</span>
+            <h2 class="section-title">Core Document <span>Services</span></h2>
+            <div class="section-divider center"></div>
+            <p class="section-subtitle mx-auto">
+                Easy_Drive provides support for a wide range of document-related services 
+                designed to simplify your administrative journey.
+            </p>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-detail-card">
+                    <div class="sdc-icon"><i class="fas fa-file-alt"></i></div>
+                    <h4>Document Application Assistance</h4>
+                    <p>We assist clients with preparing and organizing application requirements for multiple types of official and administrative documents. Our team ensures all paperwork is correctly prepared before submission.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i> Application Preparation</li>
+                        <li><i class="fas fa-check-circle"></i> Document Organization</li>
+                        <li><i class="fas fa-check-circle"></i> Requirement Guidance</li>
+                        <li><i class="fas fa-check-circle"></i> Submission Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-detail-card">
+                    <div class="sdc-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h4>Document Renewal Services</h4>
+                    <p>Expired documents can create major inconveniences. We assist clients with renewal support procedures quickly and conveniently. Never let an expired document slow you down again.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i> License Renewals</li>
+                        <li><i class="fas fa-check-circle"></i> Passport Renewals</li>
+                        <li><i class="fas fa-check-circle"></i> Permit Renewals</li>
+                        <li><i class="fas fa-check-circle"></i> Registration Renewals</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-detail-card">
+                    <div class="sdc-icon"><i class="fas fa-registered"></i></div>
+                    <h4>Registration Support</h4>
+                    <p>Easy_Drive helps users with different registration processes including vehicle registration support, administrative registrations, and identity documentation assistance.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i> Vehicle Registration</li>
+                        <li><i class="fas fa-check-circle"></i> Address Registration</li>
+                        <li><i class="fas fa-check-circle"></i> Identity Registration</li>
+                        <li><i class="fas fa-check-circle"></i> Administrative Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-detail-card">
+                    <div class="sdc-icon"><i class="fas fa-check-double"></i></div>
+                    <h4>Verification & Validation</h4>
+                    <p>We help clients understand and complete document verification procedures where applicable. Our team guides you through every verification requirement with precision.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i> Document Verification</li>
+                        <li><i class="fas fa-check-circle"></i> Identity Validation</li>
+                        <li><i class="fas fa-check-circle"></i> Certificate Authentication</li>
+                        <li><i class="fas fa-check-circle"></i> Official Validation</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-detail-card">
+                    <div class="sdc-icon"><i class="fas fa-language"></i></div>
+                    <h4>Translation Assistance</h4>
+                    <p>Need documents translated for international use? Easy_Drive provides professional multilingual assistance support for official and personal document translation needs.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i> Official Translation</li>
+                        <li><i class="fas fa-check-circle"></i> Certificate Translation</li>
+                        <li><i class="fas fa-check-circle"></i> Multilingual Support</li>
+                        <li><i class="fas fa-check-circle"></i> Certified Documents</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-detail-card">
+                    <div class="sdc-icon"><i class="fas fa-stamp"></i></div>
+                    <h4>Notarization Guidance</h4>
+                    <p>We help clients understand notarization requirements and administrative preparation processes. Our team guides you through every notary requirement clearly and efficiently.</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i> Notary Requirements</li>
+                        <li><i class="fas fa-check-circle"></i> Preparation Support</li>
+                        <li><i class="fas fa-check-circle"></i> Apostille Guidance</li>
+                        <li><i class="fas fa-check-circle"></i> Administrative Help</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REGIONAL SERVICES TABS -->
+<section class="bg-light-blue">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">By Region</span>
+            <h2 class="section-title">Services By <span>Location</span></h2>
+            <div class="section-divider center"></div>
+            <p class="section-subtitle mx-auto">
+                Select your region to view the specific document services available for you.
+            </p>
+        </div>
+
+        <!-- TABS -->
+        <ul class="nav nav-tabs-custom justify-content-center mb-5" id="regionTabs" data-aos="fade-up">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#europe">
+                    🇪🇺 Europe
+                </button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#uk">
+                    🇬🇧 United Kingdom
+                </button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#usa">
+                    🇺🇸 USA & America
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" data-aos="fade-up">
+            <!-- EUROPE TAB -->
+            <div class="tab-pane fade show active" id="europe">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="region-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Countries: Spain • Germany • France • Italy • Netherlands • Belgium • Portugal • Sweden • Norway • Poland • Switzerland
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-id-card"></i></div>
+                            <h6>Driver's License Support</h6>
+                            <p>Full application and renewal assistance for European driving licenses.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-sync"></i></div>
+                            <h6>License Renewal Assistance</h6>
+                            <p>Quick and hassle-free driving license renewal support across Europe.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-car"></i></div>
+                            <h6>Vehicle Registration</h6>
+                            <p>Vehicle registration and ownership transfer guidance for European countries.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-globe"></i></div>
+                            <h6>International Driving Permit</h6>
+                            <p>Guidance for obtaining international driving permits for travel abroad.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-home"></i></div>
+                            <h6>Residence Permit</h6>
+                            <p>Residence permit applications and renewal guidance across Europe.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-map-pin"></i></div>
+                            <h6>Address Registration</h6>
+                            <p>Municipal registration and address documentation guidance services.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                            <h6>Tax Identification</h6>
+                            <p>Tax identification number applications and social security registration.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card">
+                            <div class="rsc-icon"><i class="fas fa-passport"></i></div>
+                            <h6>Passport & Travel Docs</h6>
+                            <p>Passport renewal preparation, national ID, and visa documentation support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UK TAB -->
+            <div class="tab-pane fade" id="uk">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="region-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Serving clients throughout England, Scotland, Wales, and Northern Ireland
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-id-card"></i></div>
+                            <h6>UK Driving License</h6>
+                            <p>Full driving license support and provisional license guidance for UK residents.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-car-side"></i></div>
+                            <h6>Vehicle Registration Certificate</h6>
+                            <p>V5C logbook and vehicle registration certificate support services.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-pound-sign"></i></div>
+                            <h6>National Insurance</h6>
+                            <p>National Insurance number documentation and application guidance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-city"></i></div>
+                            <h6>Council Registration</h6>
+                            <p>Council tax registration and local authority documentation assistance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-passport"></i></div>
+                            <h6>Passport Renewal</h6>
+                            <p>UK passport renewal preparation and submission guidance support.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-briefcase"></i></div>
+                            <h6>Employment Documentation</h6>
+                            <p>Employment verification and work-related documentation assistance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-plane"></i></div>
+                            <h6>Immigration Documents</h6>
+                            <p>Immigration document guidance for residents and newcomers to the UK.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card uk">
+                            <div class="rsc-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h6>Student Admin Support</h6>
+                            <p>Student administrative documentation and registration guidance services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- USA TAB -->
+            <div class="tab-pane fade" id="usa">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="region-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Serving clients across all 50 US States and other parts of America
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-id-card"></i></div>
+                            <h6>Driver's License Assistance</h6>
+                            <p>State-specific driver's license applications and renewal guidance across the USA.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-address-card"></i></div>
+                            <h6>State ID Application</h6>
+                            <p>State identification card application and guidance for all US residents.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-car"></i></div>
+                            <h6>Vehicle Title & Registration</h6>
+                            <p>DMV vehicle title, registration support, and ownership transfer guidance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-calendar-check"></i></div>
+                            <h6>DMV Appointment Assistance</h6>
+                            <p>Help scheduling and preparing for DMV appointments efficiently.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-language"></i></div>
+                            <h6>Document Translation</h6>
+                            <p>Certified document translation support for official US submissions.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-stamp"></i></div>
+                            <h6>Notary Guidance</h6>
+                            <p>Notarization requirements and preparation assistance for US documents.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-plane"></i></div>
+                            <h6>Immigration Documentation</h6>
+                            <p>Immigration documentation guidance for US residents and newcomers.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="region-service-card usa">
+                            <div class="rsc-icon"><i class="fas fa-building"></i></div>
+                            <h6>Business Registration</h6>
+                            <p>Business registration guidance and administrative document preparation support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section py-5">
+    <div class="container text-center position-relative" data-aos="zoom-in">
+        <h2 style="color:#fff; font-weight:800; font-size:clamp(1.8rem,4vw,2.5rem); margin-bottom:15px;">
+            Don't See Your Service? Contact Us!
+        </h2>
+        <p style="color:rgba(255,255,255,0.85); font-size:1rem; margin-bottom:35px; max-width:600px; margin-left:auto; margin-right:auto;">
+            Easy_Drive offers many more document support services. Reach out to us and 
+            our team will assist you with your specific needs.
+        </p>
+        <a href="https://wa.me/16148964289" target="_blank" class="btn-whatsapp" style="font-size:1rem; padding:14px 30px;">
+            <i class="fab fa-whatsapp me-2"></i> WhatsApp: +1 (614) 896-4289
+        </a>
+    </div>
+</section>
+
+{% endblock %}

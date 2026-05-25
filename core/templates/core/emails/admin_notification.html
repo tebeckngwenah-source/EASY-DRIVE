@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Contact Message — Easy_Drive</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f4ff;
+            padding: 30px 15px;
+            color: #1a1a2e;
+        }
+        .email-wrapper {
+            max-width: 620px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(13,59,142,0.15);
+        }
+        .email-header {
+            background: linear-gradient(135deg, #0d3b8e 0%, #1a56c4 50%, #00aaff 100%);
+            padding: 35px 40px;
+            text-align: center;
+        }
+        .email-header h1 {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+        .email-header p {
+            color: rgba(255,255,255,0.85);
+            font-size: 13px;
+        }
+        .header-logo {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+        .alert-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            color: #fff;
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-top: 10px;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        .email-body {
+            padding: 40px;
+        }
+        .intro-text {
+            background: #f0f4ff;
+            border-left: 4px solid #1a56c4;
+            border-radius: 0 10px 10px 0;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.7;
+        }
+        .info-grid {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .info-item {
+            background: #f8faff;
+            border: 1px solid #e0e7ff;
+            border-radius: 12px;
+            padding: 18px 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        .info-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, #0d3b8e, #1a56c4);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex-shrink: 0;
+            color: #fff;
+        }
+        .info-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+        .info-value {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a1a2e;
+        }
+        .message-box {
+            background: #f8faff;
+            border: 1px solid #e0e7ff;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+        .message-box h3 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #0d3b8e;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .message-box p {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+        .action-buttons {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .btn-reply {
+            display: inline-block;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 14px 35px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            margin: 5px;
+        }
+        .btn-email {
+            display: inline-block;
+            background: linear-gradient(135deg, #0d3b8e, #1a56c4);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 14px 35px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            margin: 5px;
+        }
+        .timestamp-box {
+            background: #fff8e1;
+            border: 1px solid #ffe082;
+            border-radius: 10px;
+            padding: 12px 18px;
+            text-align: center;
+            font-size: 12px;
+            color: #856404;
+            margin-bottom: 20px;
+        }
+        .email-footer {
+            background: #050d1f;
+            padding: 25px 40px;
+            text-align: center;
+        }
+        .email-footer p {
+            color: rgba(255,255,255,0.6);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+        .email-footer a {
+            color: #00aaff;
+            text-decoration: none;
+        }
+        .footer-brand {
+            color: #fff;
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .divider {
+            height: 1px;
+            background: #e0e7ff;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+
+        <!-- HEADER -->
+        <div class="email-header">
+            <div class="header-logo">📋</div>
+            <h1>Easy_Drive</h1>
+            <p>New Contact Form Submission</p>
+            <span class="alert-badge">🔔 Action Required — New Client Inquiry</span>
+        </div>
+
+        <!-- BODY -->
+        <div class="email-body">
+
+            <div class="intro-text">
+                <strong>Hello Easy_Drive Team,</strong><br>
+                You have received a new message through your website contact form. 
+                A potential client is requesting document assistance services. 
+                Please review the details below and respond as soon as possible.
+            </div>
+
+            <!-- CLIENT INFO -->
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon">👤</div>
+                    <div>
+                        <div class="info-label">Full Name</div>
+                        <div class="info-value">{{ name }}</div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div>
+                        <div class="info-label">Email Address</div>
+                        <div class="info-value">
+                            <a href="mailto:{{ email }}" style="color:#1a56c4;">{{ email }}</a>
+                        </div>
+                    </div>
+                </div>
+                {% if phone %}
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div>
+                        <div class="info-label">Phone / WhatsApp</div>
+                        <div class="info-value">
+                            <a href="https://wa.me/{{ phone }}" style="color:#25d366;">{{ phone }}</a>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+                {% if country %}
+                <div class="info-item">
+                    <div class="info-icon">🌍</div>
+                    <div>
+                        <div class="info-label">Country</div>
+                        <div class="info-value">{{ country }}</div>
+                    </div>
+                </div>
+                {% endif %}
+                {% if service %}
+                <div class="info-item">
+                    <div class="info-icon">📄</div>
+                    <div>
+                        <div class="info-label">Service Requested</div>
+                        <div class="info-value">{{ service }}</div>
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="message-box">
+                <h3>💬 Client Message</h3>
+                <p>{{ message }}</p>
+            </div>
+
+            <!-- TIMESTAMP -->
+            <div class="timestamp-box">
+                ⏰ Received on: {{ timestamp }}
+            </div>
+
+            <!-- ACTION BUTTONS -->
+            <div class="action-buttons">
+                {% if phone %}
+                <a href="https://wa.me/{{ phone|cut:' '|cut:'-'|cut:'+'|cut:'('|cut:')' }}" 
+                   class="btn-reply">
+                    💬 Reply on WhatsApp
+                </a>
+                {% endif %}
+                <a href="mailto:{{ email }}?subject=Re: Your Easy_Drive Inquiry&body=Dear {{ name }},%0D%0A%0D%0AThank you for contacting Easy_Drive..." 
+                   class="btn-email">
+                    📧 Reply via Email
+                </a>
+            </div>
+
+            <div class="divider"></div>
+
+            <p style="font-size:12px; color:#999; text-align:center; line-height:1.7;">
+                This email was automatically generated by the Easy_Drive website contact form.<br>
+                Please do not reply directly to this notification email.
+            </p>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="email-footer">
+            <span class="footer-brand">🚗 Easy_Drive</span>
+            <p>
+                Your Trusted #1 Digital Document Solution<br>
+                WhatsApp: <a href="https://wa.me/16148964289">+1 (614) 896-4289</a> |
+                <a href="mailto:info@easydrive.com">info@easydrive.com</a>
+            </p>
+            <p style="margin-top:10px; font-size:11px; opacity:0.5;">
+                © 2025 Easy_Drive. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>

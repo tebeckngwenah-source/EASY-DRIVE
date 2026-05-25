@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You — Easy_Drive</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f4ff;
+            padding: 30px 15px;
+            color: #1a1a2e;
+        }
+        .email-wrapper {
+            max-width: 620px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(13,59,142,0.15);
+        }
+        .email-header {
+            background: linear-gradient(135deg, #0d3b8e 0%, #1a56c4 50%, #00aaff 100%);
+            padding: 40px;
+            text-align: center;
+        }
+        .header-logo { font-size: 50px; margin-bottom: 15px; }
+        .email-header h1 {
+            color: #fff;
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        .email-header p {
+            color: rgba(255,255,255,0.85);
+            font-size: 14px;
+        }
+        .email-body { padding: 40px; }
+        .greeting {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0d3b8e;
+            margin-bottom: 15px;
+        }
+        .body-text {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+        .success-box {
+            background: linear-gradient(135deg, #d4edda, #c3e6cb);
+            border: 1px solid #28a745;
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .success-icon {
+            font-size: 30px;
+            flex-shrink: 0;
+        }
+        .success-box p {
+            color: #155724;
+            font-size: 14px;
+            font-weight: 600;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .summary-box {
+            background: #f8faff;
+            border: 1px solid #e0e7ff;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+        .summary-box h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #0d3b8e;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #e0e7ff;
+            font-size: 13px;
+        }
+        .summary-row:last-child { border-bottom: none; }
+        .summary-label { color: #888; }
+        .summary-value { color: #1a1a2e; font-weight: 600; }
+        .next-steps {
+            background: #f0f4ff;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+        .next-steps h3 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #0d3b8e;
+            margin-bottom: 15px;
+        }
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .step-num {
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, #0d3b8e, #1a56c4);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .step-text {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.6;
+            padding-top: 4px;
+        }
+        .whatsapp-cta {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .whatsapp-cta p {
+            color: rgba(255,255,255,0.9);
+            font-size: 13px;
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+        .whatsapp-cta h4 {
+            color: #fff;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        .btn-wa {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            border: 2px solid rgba(255,255,255,0.5);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .services-list {
+            margin-bottom: 25px;
+        }
+        .services-list h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #0d3b8e;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        .service-tag {
+            display: inline-block;
+            background: #e8f0fe;
+            color: #1a56c4;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            margin: 3px;
+        }
+        .divider {
+            height: 1px;
+            background: #e0e7ff;
+            margin: 20px 0;
+        }
+        .email-footer {
+            background: #050d1f;
+            padding: 25px 40px;
+            text-align: center;
+        }
+        .email-footer p {
+            color: rgba(255,255,255,0.6);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+        .email-footer a { color: #00aaff; text-decoration: none; }
+        .footer-brand {
+            color: #fff;
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .footer-links {
+            margin: 10px 0;
+        }
+        .footer-links a {
+            color: rgba(255,255,255,0.5);
+            font-size: 11px;
+            margin: 0 8px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+
+        <!-- HEADER -->
+        <div class="email-header">
+            <div class="header-logo">✅</div>
+            <h1>Message Received!</h1>
+            <p>Easy_Drive — Your Trusted #1 Document Solution</p>
+        </div>
+
+        <!-- BODY -->
+        <div class="email-body">
+
+            <p class="greeting">Dear {{ name }},</p>
+
+            <p class="body-text">
+                Thank you for reaching out to <strong>Easy_Drive</strong>! We have successfully 
+                received your message and our professional team is already reviewing your inquiry. 
+                We will contact you as soon as possible to assist you with your document needs.
+            </p>
+
+            <!-- SUCCESS BOX -->
+            <div class="success-box">
+                <div class="success-icon">🎉</div>
+                <p>
+                    Your message has been successfully received! 
+                    Our team will respond within <strong>24 hours or less</strong>. 
+                    For faster assistance, contact us directly on WhatsApp.
+                </p>
+            </div>
+
+            <!-- SUMMARY -->
+            <div class="summary-box">
+                <h3>📋 Your Submission Summary</h3>
+                <div class="summary-row">
+                    <span class="summary-label">Name</span>
+                    <span class="summary-value">{{ name }}</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Email</span>
+                    <span class="summary-value">{{ email }}</span>
+                </div>
+                {% if phone %}
+                <div class="summary-row">
+                    <span class="summary-label">Phone / WhatsApp</span>
+                    <span class="summary-value">{{ phone }}</span>
+                </div>
+                {% endif %}
+                {% if country %}
+                <div class="summary-row">
+                    <span class="summary-label">Country</span>
+                    <span class="summary-value">{{ country }}</span>
+                </div>
+                {% endif %}
+                {% if service %}
+                <div class="summary-row">
+                    <span class="summary-label">Service Requested</span>
+                    <span class="summary-value">{{ service }}</span>
+                </div>
+                {% endif %}
+                <div class="summary-row">
+                    <span class="summary-label">Submitted On</span>
+                    <span class="summary-value">{{ timestamp }}</span>
+                </div>
+            </div>
+
+            <!-- NEXT STEPS -->
+            <div class="next-steps">
+                <h3>🚀 What Happens Next?</h3>
+                <div class="step-item">
+                    <div class="step-num">1</div>
+                    <div class="step-text">
+                        <strong>Review:</strong> Our team carefully reviews your inquiry and identifies the best assistance approach for your specific needs.
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">2</div>
+                    <div class="step-text">
+                        <strong>Contact:</strong> A professional team member will reach out to you via WhatsApp or email within 24 hours or sooner.
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">3</div>
+                    <div class="step-text">
+                        <strong>Guidance:</strong> We will explain exactly what is needed and how we can help you complete your document process efficiently.
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">4</div>
+                    <div class="step-text">
+                        <strong>Action:</strong> Our experts begin assisting you professionally from the comfort of your home — no queues, no stress!
+                    </div>
+                </div>
+            </div>
+
+            <!-- WHATSAPP CTA -->
+            <div class="whatsapp-cta">
+                <h4>💬 Need Faster Assistance?</h4>
+                <p>
+                    Don't wait! Chat with our team directly on WhatsApp for 
+                    instant support. We respond quickly and professionally.
+                </p>
+                <a href="https://wa.me/16148964289" class="btn-wa">
+                    💬 WhatsApp: +1 (614) 896-4289
+                </a>
+            </div>
+
+            <!-- SERVICES WE OFFER -->
+            <div class="services-list">
+                <h3>📄 Services We Offer</h3>
+                <span class="service-tag">🪪 Driver's License</span>
+                <span class="service-tag">🚗 Vehicle Registration</span>
+                <span class="service-tag">🏠 Residence Permit</span>
+                <span class="service-tag">📘 Passport Renewal</span>
+                <span class="service-tag">💼 Work Permit</span>
+                <span class="service-tag">🌐 Document Translation</span>
+                <span class="service-tag">✒️ Notarization</span>
+                <span class="service-tag">📅 Appointment Booking</span>
+                <span class="service-tag">🎓 Student Support</span>
+                <span class="service-tag">✈️ Visa Documentation</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <p style="font-size:12px; color:#999; text-align:center; line-height:1.7;">
+                If you did not submit this form, please ignore this email.<br>
+                This is an automated confirmation from Easy_Drive website.
+            </p>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="email-footer">
+            <span class="footer-brand">🚗 Easy_Drive</span>
+            <p>
+                Your Trusted #1 Digital Document Solution<br>
+                Fast • Secure • Professional • Convenient
+            </p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Our Services</a>
+            </div>
+            <p style="margin-top:10px; font-size:11px; opacity:0.5;">
+                © 2025 Easy_Drive. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
